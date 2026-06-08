@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Last Saturday of the 90s</title>
+  <meta name="description" content="A nostalgic 90s football trivia game with lineups, Football Italia, commentary chaos and cult heroes." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero" id="home">
+      <h1>THE LAST SATURDAY<br>OF THE 90s</h1>
+      <p class="subtitle">It’s Saturday morning. The curtains are half-closed. Match magazine is on the floor. Football Italia is about to start. No Google. No VAR. Just memory.</p>
+      <div class="badges">
+        <span class="badge">📺 Football Italia</span>
+        <span class="badge">📼 VHS Mode</span>
+        <span class="badge">🧠 Complete the Lineups</span>
+        <span class="badge">🎙️ Commentary Chaos</span>
+        <span class="badge">🇮🇪 UK & Irish Nostalgia</span>
+      </div>
+      <button onclick="startGame()">START SATURDAY</button>
+      <button class="secondary" onclick="shuffleAndStart()">SHUFFLE GAME</button>
+    </section>
+
+    <main id="game" style="display:none"></main>
+    <div class="footer">Made for WhatsApp groups, pub quizzes and anyone who still misses Teletext.</div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
